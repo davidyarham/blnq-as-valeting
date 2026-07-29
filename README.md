@@ -1,2 +1,3 @@
-# blnq-as-valeting
-Created with Blnq Studio
+# AS Valeting
+
+Created with [Blnq Studio](https://blnq.studio/e/ffi7CA5)

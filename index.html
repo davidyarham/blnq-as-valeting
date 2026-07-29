@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="AS Valeting — Driven by Detail. Professional mobile car valeting services. Hand wash, mini valet, full valet and more. Book today.">
+    <title>AS Valeting | Driven by Detail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Barlow+Condensed:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <nav id="nav">
+        <div class="nav-wrap">
+            <a href="#" class="brand">
+                <div class="brand-mark">
+                    <span class="bm-as">AS</span>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-name">AS Valeting</span>
+                    <span class="brand-sub">Driven by Detail</span>
+                </div>
+            </a>
+            <div class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a href="#contact" class="nav-cta">
+                Book Now
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-img">
+            <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=1920&q=85" alt="Professionally valeted luxury car gleaming in blue light">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <!-- Animated FX layer -->
+        <div class="hero-fx" aria-hidden="true">
+            <div class="hfx-glow"></div>
+            <div class="hfx-scanline"></div>
+            <canvas class="hfx-particles" id="heroCanvas"></canvas>
+            <div class="hfx-streak hfx-streak--1"></div>
+            <div class="hfx-streak hfx-streak--2"></div>
+            <div class="hfx-streak hfx-streak--3"></div>
+            <div class="hfx-grid"></div>
+        </div>
+
+        <div class="hero-body">
+            <div class="eyebrow">
+                <span class="eyebrow-rule"></span>
+                <span class="eyebrow-text">Mobile Valeting &nbsp;·&nbsp; Driven by Detail</span>
+            </div>
+            <h1 class="hero-h1">
+                <span class="h1-line h1-line--1">Your Car.</span><br>
+                <em class="h1-line h1-line--2">Perfected.</em>
+            </h1>
+            <p class="hero-lead">From a quick exterior wash to a full showroom detail, AS Valeting delivers a premium
+                finish — at your door, on your schedule.</p>
+            <div class="hero-actions">
+                <a href="#pricing" class="btn-primary">View Prices <i data-lucide="arrow-right"></i></a>
+                <a href="#contact" class="btn-ghost"><i data-lucide="calendar"></i> Book a Valet</a>
+            </div>
+        </div>
+        <div class="hero-foot">
+            <div class="hero-stat">
+                <span class="hs-num" data-count="100" data-suffix="%">100%</span><span class="hs-label">Mobile Service</span>
+            </div>
+            <div class="hero-stat">
+                <span class="hs-num" data-stars="true">5★</span><span class="hs-label">Rated Service</span></div>
+            <div class="hero-stat"><span class="hs-num">Same</span><span class="hs-label">Day Availability</span></div>
+            <div class="hero-stat"><span class="hs-num">All</span><span class="hs-label">Vehicle Types</span></div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <div class="section-head">
+            <div class="sh-left">
+                <span class="label">— What We Offer</span>
+                <h2>Our Services</h2>
+            </div>
+            <p class="sh-right">Every service is carried out with premium products, a keen eye for detail, and a genuine
+                passion for cars. We come to you — no waiting, no driving.</p>
+        </div>
+        <div class="services-grid">
+            <div class="svc">
+                <div class="svc-num">01</div>
+                <div class="svc-icon"><i data-lucide="droplets"></i></div>
+                <h3>Car Exterior Wash</h3>
+                <p>Snow foam, pre-wash, hand wash &amp; dry, wheels cleaned, and windows polished and tyres dressed. The perfect regular
+                    maintenance wash.</p>
+            </div>
+            <div class="svc">
+                <div class="svc-num">02</div>
+                <div class="svc-icon"><i data-lucide="car"></i></div>
+                <h3>Mini Valet</h3>
+                <p>Full exterior wash plus interior vacuum, dash wipe &amp; plastics cleaned, windows cleaned inside
+                    and out, door shuts wiped and air freshener finish.</p>
+            </div>
+            <div class="svc">
+                <div class="svc-num">03</div>
+                <div class="svc-icon"><i data-lucide="sparkles"></i></div>
+                <h3>Full Valet</h3>
+                <p>Everything in the mini valet plus deep interior clean, seats and mats shampooed, trim detailed, boot vacuumed and finished with a spray wax protection..</p>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing" id="pricing">
+        <div class="section-head">
+            <div class="sh-left">
+                <span class="label">— Transparent Pricing</span>
+                <h2>Price List</h2>
+            </div>
+            <p class="sh-right">Clear, honest pricing with no hidden extras. All prices include the full listed service
+                — just book and we'll take care of the rest.</p>
+        </div>
+
+        <div class="pricing-main">
+            <!-- Car Exterior -->
+            <div class="price-card">
+                <div class="pc-icon">
+                    <i data-lucide="droplets"></i>
+                </div>
+                <div class="pc-header">
+                    <h3>Car Exterior Wash</h3>
+                    <div class="pc-price">£25 </div>
+                </div>
+                <a href="#contact" class="btn-primary pc-btn">Book This <i data-lucide="arrow-right"></i></a>
+            </div>
+
+            <!-- Mini Valet -->
+            <div class="price-card price-card--feature price-card--accent">
+                <div class="pc-icon">
+                    <i data-lucide="car"></i>
+                </div>
+                <div class="pc-header">
+                    <h3>Mini Valet</h3>
+                    <div class="pc-price">£40 </div>
+                </div>
+                
+                <a href="#contact" class="btn-primary pc-btn">Book This <i data-lucide="arrow-right"></i></a>
+            </div>
+
+            <!-- Mini Valet -->
+            <div class="price-card price-card--feature">
+                <div class="pc-icon">
+                    <i data-lucide="sparkles"></i>
+                </div>
+                <div class="pc-header">
+                    <h3>Full Valet</h3>
+                    <div class="pc-price">£60 </div>
+                </div>
+            
+                <a href="#contact" class="btn-primary pc-btn">Book This <i data-lucide="arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Additional Charges -->
+        
+    </section>
+
+    <!-- GALLERY -->
+    <section class="work" id="gallery">
+        <div class="work-head">
+            <span class="label">— Results Speak for Themselves</span>
+            <h2>Before &amp; After</h2>
+        </div>
+        <div class="work-grid">
+            <div class="wg-feature">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1400&q=85" alt="Freshly valeted car with a mirror-like finish">
+                <div class="wg-info">
+                    <span class="wg-tag">Exterior Detail</span><span class="wg-make">Show-Ready Finish</span></div>
+            </div>
+            <div class="wg-side">
+                <div class="wg-item">
+                    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80" alt="Gleaming alloy wheels after professional cleaning">
+                    <div class="wg-info"><span class="wg-tag">Wheels</span><span class="wg-make">Deep Clean</span></div>
+                </div>
+                <div class="wg-item">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80" alt="Spotless car interior after mini valet">
+                    <div class="wg-info"><span class="wg-tag">Interior</span><span class="wg-make">Mini Valet</span>
+                    </div>
+                </div>
+            </div>
+            <div class="wg-row">
+                <div class="wg-item">
+                    <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800&q=80" alt="Sports car after full exterior wash">
+                    <div class="wg-info">
+                        <span class="wg-tag">Exterior</span><span class="wg-make">Hand Wash &amp; Dry</span></div>
+                </div>
+                <div class="wg-item">
+                    <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=80" alt="Luxury saloon after valeting">
+                    <div class="wg-info">
+                        <span class="wg-tag">Full Valet</span><span class="wg-make">Saloon Detail</span></div>
+                </div>
+                <div class="wg-item">
+                    <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=800&q=80" alt="Close up of perfectly cleaned paintwork">
+                    <div class="wg-info"><span class="wg-tag">Paint</span><span class="wg-make">Hydrophobic Coat</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="work-cta">
+            <a href="#contact" class="btn-primary">Book Your Valet <i data-lucide="arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900&q=80" alt="AS Valeting professional at work">
+        </div>
+        <div class="about-body">
+            <span class="label">— Who We Are</span>
+            <h2>Driven by Detail</h2>
+            <p>AS Valeting was founded on a simple principle: every car deserves to look its best. We're car enthusiasts
+                first — and that passion shows in every wash, every wipe, and every finish we deliver.</p>
+            <p>As a fully mobile service, we bring professional-grade equipment directly to you. No queues, no dropping
+                off, no wasted time — just a beautifully clean car waiting on your driveway.</p>
+            <ul class="about-badges">
+                <li><i data-lucide="check"></i> Fully mobile — we come to your location</li>
+                <li><i data-lucide="check"></i> Professional-grade products and equipment</li>
+                <li><i data-lucide="check"></i> All vehicle types welcome — cars, SUVs, vans</li>
+                <li><i data-lucide="check"></i> Same-day and weekend bookings available</li>
+            </ul>
+            <a href="#contact" class="btn-primary">Get in Touch <i data-lucide="arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process" id="process">
+        <div class="section-head">
+            <div class="sh-left">
+                <span class="label">— How It Works</span>
+                <h2>Book in 4 Steps</h2>
+            </div>
+            <p class="sh-right">Getting your car looking its best has never been easier. From booking to gleaming
+                finish, we handle everything.</p>
+        </div>
+        <div class="process-steps">
+            <div class="pstep">
+                <div class="ps-num">01</div>
+                <i data-lucide="calendar"></i>
+                <h3>Book Online</h3>
+                <p>Choose your service, pick a date and time, and share your location. Takes less than two minutes.<br/><br/>* You must provide and outside water tap and an electric socket</p>
+            </div>
+            <div class="pstep">
+                <div class="ps-num">02</div>
+                <i data-lucide="truck"></i>
+                <h3>We Arrive</h3>
+                <p>We arrive equipped at your chosen location — home, work, or anywhere convenient.</p>
+            </div>
+            <div class="pstep">
+                <div class="ps-num">03</div>
+                <i data-lucide="sparkles"></i>
+                <h3>We Detail</h3>
+                <p>We carry out your chosen service with professional products, attention to detail, and real care.</p>
+            </div>
+            <div class="pstep">
+                <div class="ps-num">04</div>
+                <i data-lucide="star"></i>
+                <h3>Enjoy the Shine</h3>
+                <p>Hand back your key, admire the results, and drive away in a car that looks better than ever.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-head">
+            <div class="sh-left">
+                <span class="label">— Happy Customers</span>
+                <h2>What They Say</h2>
+            </div>
+            <p class="sh-right">Don't just take our word for it. Here's what our customers say after every visit.</p>
+        </div>
+        <div class="tgrid">
+            <div class="tcard">
+                <div class="tcard-stars">
+                    <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+                </div>
+                <blockquote>"Absolutely incredible service. My car looks brand new — and they came to my house while I
+                    was working. Couldn't be easier."</blockquote>
+                <div class="tcard-author">
+                    <div class="ta-init">JM</div>
+                    <div class="ta-info"><strong>James Mitchell</strong><span>Mini Valet · BMW 3 Series</span></div>
+                </div>
+            </div>
+            <div class="tcard tcard--accent">
+                <div class="tcard-stars">
+                    <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+                </div>
+                <blockquote>"Booked the seat shampoo add-on — two kids and a dog meant it was desperately needed. The
+                    results were unreal. Genuinely couldn't believe it."</blockquote>
+                <div class="tcard-author">
+                    <div class="ta-init">SH</div>
+                    <div class="ta-info">
+                        <strong>Sarah Hodgson</strong><span>Mini Valet + Seat Shampoo · VW Tiguan</span></div>
+                </div>
+            </div>
+            <div class="tcard">
+                <div class="tcard-stars">
+                    <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+                </div>
+                <blockquote>"Used AS Valeting before selling my car. The buyer couldn't believe how clean it was — I'm
+                    convinced it added money to the sale price."</blockquote>
+                <div class="tcard-author">
+                    <div class="ta-init">DP</div>
+                    <div class="ta-info"><strong>Daniel Price</strong><span>Full Exterior + Sealant · Audi A4</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="contact-left">
+            <span class="label">— Get in Touch</span>
+            <h2>Book Your Valet</h2>
+            <p>Ready for a spotless car? Fill in the form and we'll get back to you to confirm your booking. Same-day
+                and weekend slots available.</p>
+            <div class="contact-details">
+                <div class="cdetail">
+                    <i data-lucide="phone"></i>
+                    <div><strong>Call or Text</strong><a href="tel:+447495267247">07495 267 247</a></div>
+                </div>
+                <div class="cdetail">
+                    <i data-lucide="mail"></i>
+                    <div><strong>Email</strong><a href="mailto:asvaletservices@gmail.com">asvaletservices@gmail.com</a></div>
+                </div>
+                <div class="cdetail">
+                    <i data-lucide="map-pin"></i>
+                    <div><strong>Coverage Area</strong><span>Mobile service — we come to you</span></div>
+                </div>
+                <div class="cdetail">
+                    <i data-lucide="clock"></i>
+                    <div>
+                        <strong>Hours</strong><span>Monday – Saturday &nbsp;·&nbsp; 8 am – 6 pm<br>Sunday &nbsp;·&nbsp; By arrangement</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="contact-right">
+            <form id="cform" novalidate>
+                <h3>Request a Booking</h3>
+                <div class="fg"><label for="f-name">Full Name <span class="req">*</span></label><input id="f-name" name="name" type="text" placeholder="Your name" autocomplete="name" required></div>
+                <fieldset class="fset">
+                    <legend>Phone or Email <span class="req">*</span></legend>
+                    <p class="fhint" id="contact-hint">Give us at least one way to reach you.</p>
+                    <div class="frow">
+                        <div class="fg"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" placeholder="07XXX XXX XXX" autocomplete="tel" aria-describedby="contact-hint"></div>
+                        <div class="fg"><label for="f-email">Email</label><input id="f-email" name="email" type="email" placeholder="your@email.com" autocomplete="email" aria-describedby="contact-hint"></div>
+                    </div>
+                </fieldset>
+                <div class="fg"><label for="f-vehicle">Vehicle Make &amp; Model <span class="req">*</span></label><input id="f-vehicle" name="vehicle" type="text" placeholder="e.g. BMW 3 Series" required>
+                </div>
+                <div class="fg">
+                    <label for="f-service">Service Required <span class="req">*</span></label>
+                    <select id="f-service" name="service" required>
+          <option value="">Select a service...</option>
+          <option>Car Exterior Wash - £25</option>
+          <option>Mini Valet - £40</option>
+          <option>Full Valet - £60</option>
+        </select>
+                </div>
+                <div class="fg"><label for="f-location">Location / Postcode <span class="req">*</span></label><input id="f-location" name="location" type="text" placeholder="Where should we come to?" required>
+                </div>
+                <div class="fg">
+                    <label for="f-when">Preferred Date &amp; Time <span class="req">*</span></label><textarea id="f-when" name="when" rows="3" placeholder="e.g. Saturday 12 April, any time after 9am..." required></textarea>
+                </div>
+                <button type="submit" class="btn-primary btn-submit">Send Booking Request <i data-lucide="send"></i></button>
+            </form>
+
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="brand-mark lg">
+                    <span class="bm-as">AS</span>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-name">AS Valeting</span>
+                    <span class="brand-sub">Driven by Detail</span>
+                </div>
+            </div>
+            <div class="footer-nav">
+                <div class="fn-col">
+                    <span class="fn-head">Services</span>
+                    <a href="#services">Car Exterior Wash</a>
+                    <a href="#services">Mini Valet</a>
+                    <a href="#services">Full Valet</a>
+                </div>
+                <div class="fn-col">
+                    <span class="fn-head">Company</span>
+                    <a href="#about">About Us</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#testimonials">Reviews</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#contact">Book a Valet</a>
+                </div>
+                <div class="fn-col">
+                    <span class="fn-head">Contact</span>
+                    <a href="tel:+447495267247">07495 267 247</a>
+                    <a href="mailto:asvaletservices@gmail.com">asvaletservices@gmail.com</a>
+                    <span>Mobile Service — We Come to You</span>
+                    <span class="fn-hours">Mon–Sat 8am–6pm</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 AS Valeting. All rights reserved. &nbsp;·&nbsp; Driven by Detail</p>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i data-lucide="camera"></i></a>
+                <a href="#" aria-label="Facebook"><i data-lucide="users"></i></a>
+                <a href="#" aria-label="Social"><i data-lucide="share-2"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
